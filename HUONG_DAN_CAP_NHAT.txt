@@ -1,0 +1,12 @@
+CAP NHAT TU v0.1.0 LEN v0.2.0
+
+1. Tat tool va cua so npm run tauri:dev.
+2. Giai nen goi nay.
+3. Copy toan bo file/thu muc ben trong vao thu muc Va Tool Reup_KhoiDau cu va chon Replace.
+4. Khong xoa cac file ffmpeg.exe, ffprobe.exe, yt-dlp.exe dang co.
+5. Mo CMD tai thu muc du an va chay:
+
+   npm install
+   npm run tauri:dev
+
+aria2c.exe la tuy chon. Neu co, dat tai cong_cu_nhi_phan\aria2\aria2c.exe.

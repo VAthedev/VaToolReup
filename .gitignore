@@ -1,0 +1,41 @@
+﻿# Node
+node_modules/
+dist/
+
+# Rust
+src-tauri/target/
+
+# Python
+.venv/
+**/.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# AI models
+nha_cung_cap/video_ai/models/
+
+# Cache và file tạm
+cache/
+temp/
+tmp/
+*.log
+
+# Thông tin bí mật
+.env
+.env.*
+!.env.example
+*cookies*.txt
+cookies/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# FFmpeg binaries lớn - lưu riêng trên Google Drive
+cong_cu_nhi_phan/ffmpeg/ffmpeg.exe
+cong_cu_nhi_phan/ffmpeg/ffprobe.exe
+
+# FFmpeg binaries lớn - lưu riêng trên Google Drive
+cong_cu_nhi_phan/ffmpeg/ffmpeg.exe
+cong_cu_nhi_phan/ffmpeg/ffprobe.exe

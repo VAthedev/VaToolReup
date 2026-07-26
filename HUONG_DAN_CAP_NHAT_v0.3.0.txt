@@ -1,0 +1,22 @@
+CAP NHAT Va Tool Reup v0.2.0 -> v0.3.0
+
+1. Tat tool va Ctrl+C cac cua so npm run tauri:dev.
+2. Giai nen goi cap nhat vao:
+   C:\Users\vasec\Downloads\Va Tool Reup_KhoiDau
+3. Chon Replace the files in the destination.
+4. Khong xoa:
+   - cong_cu_nhi_phan\ffmpeg\ffmpeg.exe
+   - cong_cu_nhi_phan\ffmpeg\ffprobe.exe
+   - cong_cu_nhi_phan\yt_dlp\yt-dlp.exe
+   - nha_cung_cap\douyin_api\
+5. Khong can npm install vi ban nay khong them thu vien JavaScript.
+6. Lan dau Rust se tai them reqwest. Can Internet.
+7. Chay Douyin API:
+   powershell -ExecutionPolicy Bypass -File .\kich_ban\chay_douyin_api.ps1
+8. Mo CMD khac va chay:
+   npm run tauri:dev
+
+KET QUA DUNG:
+- Douyin: giao dien hien "Douyin API truc tiep" va do phan giai 1080x1920 neu API tra nguon 1080p.
+- API loi: tool hien "fallback" va tu chuyen sang yt-dlp.
+- Bilibili: van dung yt-dlp + FFmpeg.
