@@ -86,7 +86,7 @@ class BilibiliWebCrawler:
         return response
 
     # 获取视频流地址
-    async def fetch_video_playurl(self, bv_id: str, cid: str, qn: str = "64") -> dict:
+    async def fetch_video_playurl(self, bv_id: str, cid: str, qn: str = "80") -> dict:
         # 获取请求头信息
         kwargs = await self.get_bilibili_headers()
         # 创建基础爬虫对象
@@ -324,6 +324,38 @@ class BilibiliWebCrawler:
 
     "-------------------------------------------------------main-------------------------------------------------------"
 
+    async def update_cookie(self, cookie: str):
+        """
+        Cập nhật Cookie Bilibili trong bộ nhớ và config.yaml.
+        """
+        global config
+
+        cookie = cookie.strip()
+
+        if not cookie:
+            raise ValueError("Cookie Bilibili không được để trống")
+
+        service = "bilibili"
+
+        # Có hiệu lực ngay trong bộ nhớ.
+        config["TokenManager"][service]["headers"]["cookie"] = cookie
+
+        # Lưu lại cho lần mở tool sau.
+        config_path = f"{path}/config.yaml"
+
+        with open(config_path, "w", encoding="utf-8") as file:
+            yaml.safe_dump(
+                config,
+                file,
+                default_flow_style=False,
+                allow_unicode=True,
+                indent=2,
+                sort_keys=False,
+            )
+
+        # Không in nội dung cookie ra log.
+        print("Bilibili cookie updated successfully")
+        
     async def main(self):
         """-------------------------------------------------------handler接口列表-------------------------------------------------------"""
 

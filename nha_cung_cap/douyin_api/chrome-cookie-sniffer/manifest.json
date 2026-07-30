@@ -11,7 +11,11 @@
     ],
     "host_permissions": [
       "https://*.douyin.com/*",
-      "https://douyin.com/*"
+      "https://douyin.com/*",
+      "https://*.bilibili.com/*",
+      "https://bilibili.com/*",
+      "http://127.0.0.1/*",
+      "http://localhost/*"
     ],
     "background": {
       "service_worker": "background.js"
@@ -20,5 +24,4 @@
       "default_popup": "popup.html",
       "default_title": "Cookie Sniffer"
     }
-  }
-  
+}

@@ -4,13 +4,19 @@ console.log('Cookie Sniffer service worker 已启动');
 // 服务配置
 const SERVICES = {
   douyin: {
-    name: 'douyin',
-    displayName: '抖音',
-    domains: ['douyin.com'],
-    cookieDomain: '.douyin.com'
-  }
-};
+    name: "douyin",
+    displayName: "抖音",
+    domains: ["douyin.com"],
+    cookieDomain: ".douyin.com",
+  },
 
+  bilibili: {
+    name: "bilibili",
+    displayName: "哔哩哔哩",
+    domains: ["bilibili.com"],
+    cookieDomain: ".bilibili.com",
+  },
+};
 // 获取服务名称
 function getServiceFromUrl(url) {
   for (const [key, service] of Object.entries(SERVICES)) {
@@ -155,7 +161,10 @@ chrome.webRequest.onBeforeSendHeaders.addListener(
         }
       }
     },
-    { urls: ["https://*.douyin.com/*", "https://douyin.com/*"] },
+    { urls: [
+        "https://*.douyin.com/*", "https://douyin.com/*",
+        "https://*.bilibili.com/*", "https://bilibili.com/*"
+      ] },
     ["requestHeaders", "extraHeaders"]
   );
 
