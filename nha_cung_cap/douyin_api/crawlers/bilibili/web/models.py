@@ -35,5 +35,5 @@ class PlayUrl(BaseRequestsModel):
     fnval: str = '4048'
     bvid: str
     cid: str
-    
-
+    fourk: str = '1'
+    high_quality: str = '1'
