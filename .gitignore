@@ -39,3 +39,8 @@ cong_cu_nhi_phan/ffmpeg/ffprobe.exe
 # FFmpeg binaries lớn - lưu riêng trên Google Drive
 cong_cu_nhi_phan/ffmpeg/ffmpeg.exe
 cong_cu_nhi_phan/ffmpeg/ffprobe.exe
+
+# Config chứa cookie thật - không đẩy lên Git
+nha_cung_cap/douyin_api/crawlers/bilibili/web/config.yaml
+nha_cung_cap/douyin_api/crawlers/douyin/web/config.yaml
+nha_cung_cap/douyin_api/config.yaml
